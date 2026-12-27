@@ -1,4 +1,4 @@
-## Hi there 👋
+## Helloooo there 
 
 <!--
 **Jason3N/Jason3N** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Welcome to my Github! 
+
+Currently, my current obsession is Deadlock, so all my repositories are named after it. I'm currently upskilling through a combination of my work on Kubernetes/Docker/Helm at Capital One and my interest in distributed systems and optimizing absolutely everything and anything to make the numbers go up. 
