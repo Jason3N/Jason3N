@@ -17,4 +17,6 @@ Here are some ideas to get you started:
 
 Welcome to my Github! 
 
-Currently, my current obsession is Deadlock, so all my repositories are named after it. I'm currently upskilling through a combination of my work on Kubernetes/Docker/Helm at Capital One and my interest in distributed systems and optimizing absolutely everything and anything to make the numbers go up. 
+Currently, my current obsession is Deadlock, so all my repositories are named after Champs in the game. 
+
+I'm currently up-skilling through a combination of my work on Kubernetes/Docker/Helm at Capital One and my interest in distributed systems and optimizing absolutely everything and anything to make the numbers go up. 
